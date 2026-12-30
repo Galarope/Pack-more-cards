@@ -1,0 +1,24 @@
+Funk & Disco Music Pack - by Janevo
+https://janevo.itch.io
+
+LICENSE
+
+You MAY:
+- use these tracks for free in personal and commercial games, apps, game jams,
+  prototypes, trailers and videos about your game;
+- edit, cut, loop, remix and convert the tracks to fit your project.
+
+Credit is not required, but "Music by Janevo" is very welcome.
+
+You MAY NOT:
+- resell, redistribute or re-upload the tracks as music on their own
+  (as a music pack, sound library, stock music site, streaming service, etc.);
+- register the tracks (or any work containing them) in YouTube Content ID
+  or any other content identification system.
+
+YOUTUBE CONTENT ID
+These tracks are registered with YouTube Content ID. If you use them in a
+YouTube video and get a claim, it is not a strike. Just leave a comment on the
+pack page with the link to your video and the claim will be released.
+
+All tracks are composed and produced by a human. No generative AI.

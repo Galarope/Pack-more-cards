@@ -1,0 +1,17 @@
+{
+  "name": "crinkle",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "build": "esbuild src/main.js --bundle --minify --format=iife --outfile=dist/game.js",
+    "start": "node tools/serve.mjs",
+    "test": "node tools/sim.mjs"
+  },
+  "devDependencies": {
+    "@breezystack/lamejs": "^1.2.7",
+    "esbuild": "^0.28.2",
+    "sharp": "^0.35.6",
+    "three": "^0.188.0"
+  }
+}

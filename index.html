@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='6' y='2' width='20' height='28' rx='2.5' fill='%2316241b'/%3E%3Crect x='9' y='5' width='14' height='13' fill='%23cbdc86'/%3E%3Cpath d='M9 22h14M9 26h8' stroke='%23fff' stroke-width='2'/%3E%3C/svg%3E">
+<title>Crinkle</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage"></div>
+<div id="flash"></div>
+<div id="shout" aria-live="polite"></div>
+
+<div id="hud">
+  <header>
+    <div class="brand">Crinkle</div>
+    <div class="level" title="Collector level">Level <b id="lvl">1</b><i><u id="xp"></u></i></div>
+    <nav>
+      <button data-open="binder">Binder</button>
+      <button data-open="upgrades">Upgrades<em id="dotU"></em></button>
+      <button data-open="goals">Goals<em id="dotG"></em></button>
+      <button data-open="settings">Settings</button>
+    </nav>
+    <div class="glint" id="glint" title="Shards. Every card gives some, new ones give double"><s></s><b id="glintN">0</b></div>
+  </header>
+  <section id="setinfo"></section>
+  <section id="tiers"></section>
+  <p id="hint"></p>
+</div>
+
+<div id="caption"></div>
+<div id="tags"></div>
+<div id="after"></div>
+<div id="info"></div>
+<div id="sheet" role="dialog" aria-modal="true"></div>
+<div id="toasts" aria-live="polite"></div>
+<noscript>Crinkle needs JavaScript.</noscript>
+<script src="assets/sfx.js"></script>
+<script src="dist/game.js"></script>
+</body>
+</html>
